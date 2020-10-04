@@ -1,7 +1,6 @@
 ### Contents
-* [C#](#c)
-    * [Image Compatibility](#image-compatibility)
-    * [Hyper-V Isolation](#hyper-v-isolation)
+* [Image Compatibility](#image-compatibility)
+* [Hyper-V Isolation](#hyper-v-isolation)
 
 ## Image Compatibility
 
