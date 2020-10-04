@@ -4,8 +4,6 @@ User Guide
     * [[Server]]
     * [[Probe]]
 * [[Advanced]]
-    * [[Image Compatibility]]
-    * [[Hyper-V Isolation]]
 
 Setup
 -----
