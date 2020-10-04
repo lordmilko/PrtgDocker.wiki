@@ -3,7 +3,7 @@ Creating Docker containers with PrtgDocker simple process that can be achieved a
 1. Create a Windows Server 2019 LTSC (1809, 17763.864)
 2. [[Install Docker]]
 3. Clone the PrtgDocker repo to your computer
-4. Provide a copy or specify the path to the PRTG installers you'd like to process
+4. Copy any installers you'd like to containerize into the repo
 5. Run `New-PrtgBuild` to create an *image* encapsulating the PRTG installation you'd like to run
 6. Run `New-PrtgContainer` to create a *container* out of your previously created *image* that actually runs the instance of PRTG
 
@@ -13,7 +13,7 @@ git clone https://github.com/lordmilko/PrtgDocker
 cd PrtgDocker
 build.cmd
 
-New-PrtgBuild -Path C:\Installer
+New-PrtgBuild
 New-PrtgContainer
 ```
 
