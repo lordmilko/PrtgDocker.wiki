@@ -39,6 +39,12 @@ New-PrtgContainer -Probe
 
 In reality, while this will technically create you a working container with a running probe, it won't know what PRTG Server to connect to, and even if it did it would lose all of its configuration when the container shuts down.
 
+The following illustrates the typical command I use when creating a probe
+
+```powershell
+New-PrtgContainer -Probe -Name "New York 1" -Server prtg.example.com -Volume -CredentialSpec -CredentialSpecAccount container_gmsa -CustomSensorsPath "\\fs-1.contoso.local\CustomSensors"
+```
+
 The following table describes the parameters that can be specified to `New-PrtgContainer` when creating a probe
 
 | Parameter                | Default     | Description                                                                                              |
@@ -63,12 +69,6 @@ Unlike with `New-PrtgBuild`, *most* of the parameters to `New-PrtgContainer` are
 * `-Volume` ensures that your PRTG Probe config is saved, and that your PRTG Core Server recognizes it as an existing probe when the container is next restarted
 * `-CustomSensorsPath` allows you to redirect the *Custom Sensors* folder in Program Files to a common network location. If you plan on using any Custom Sensors, this is highly recommended to eliminate the need to copy and paste multiple copies of your sensors everywhere
 * `-CredentialSpec` and `-CredentialSpecAccount` allow your container to use Active Directory authentication, which is required when using a `-CustomSensorsPath`
-
-The following illustrates the typical command I use when creating a probe
-
-```powershell
-New-PrtgContainer -Probe -Name "New York 1" -Server prtg.example.com -Volume -CredentialSpec -CredentialSpecAccount container_gmsa -CustomSensorsPath "\\fs-1.contoso.local\CustomSensors"
-```
 
 Once you plug in your `-ServerUrl`, `-CredentialSpecAccount` and `-CustomSensorsPath`, the only variable every time is going to be the `-Name`. For convenience, you may wish to wrap this up in a function of your own, that you can potentially add to the copy of `PrtgDocker.ps1` that you use in your environment.
 
