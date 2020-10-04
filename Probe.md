@@ -64,7 +64,7 @@ The following table describes the parameters that can be specified to `New-PrtgC
 
 Unlike with `New-PrtgBuild`, *most* of the parameters to `New-PrtgContainer` are very important; I would strongly recommend using *all* of `-Probe`, `-Name`, `-ServerUrl`, `-Volume`, `-CustomSensorsPath`, `-CredentialSpec` and `-CredentialSpecAccount` whenever you create a probe.
 
-* `-Probe specifies that we're creating a probe`
+* `-Probe` specifies that we're creating a probe`
 * `-Name` and `-ServerUrl` inform the PRTG Probe of both the name it should give itself, and the address of the PRTG Server it should connect to
 * `-Volume` ensures that your PRTG Probe config is saved, and that your PRTG Core Server recognizes it as an existing probe when the container is next restarted
 * `-CustomSensorsPath` allows you to redirect the *Custom Sensors* folder in Program Files to a common network location. If you plan on using any Custom Sensors, this is highly recommended to eliminate the need to copy and paste multiple copies of your sensors everywhere
