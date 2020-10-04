@@ -1,6 +1,9 @@
 ### Contents
+* [Custom Sensors Redirection](#custom-sensors-redirection)
 * [Image Compatibility](#image-compatibility)
 * [Hyper-V Isolation](#hyper-v-isolation)
+
+## Custom Sensors Redirection
 
 ## Image Compatibility
 
