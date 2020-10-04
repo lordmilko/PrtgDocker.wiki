@@ -1,0 +1,3 @@
+*PrtgDocker* enables sysadmins that may not have any experience with Docker to containerize their PRTG systems without necessarily having to worry about understanding the basics of the Docker CLI. A side effect of this however is that
+a. when something goes wrong, you have no idea what to do, which ties in with
+b. Docker for Windows has a *lot* of problems that don't exist on other platforms (which ties in with the above)
