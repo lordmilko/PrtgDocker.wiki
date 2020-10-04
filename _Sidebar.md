@@ -4,7 +4,7 @@ User Guide
     * [[Server]]
     * [[Probe]]
 * [[Advanced]]
-* [[Tips & Tricks]]
+* [Tips & Tricks](Tips-&-Tricks)
 
 Setup
 -----
