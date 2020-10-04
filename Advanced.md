@@ -1,3 +1,8 @@
+### Contents
+* [C#](#c)
+    * [Image Compatibility](#image-compatibility)
+    * [Hyper-V Isolation](#hyper-v-isolation)
+
 ## Image Compatibility
 
 PRTG is compatible with both Windows Server 2016 and 2019 based images when utilizing (mainly) 64-bit executables. When installing in Server Core 2019 based images, PrtgDocker will
