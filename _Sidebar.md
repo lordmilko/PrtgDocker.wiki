@@ -9,5 +9,5 @@ User Guide
 
 Setup
 -----
-* [[Docker]]
-* [[gMSA]]
+* [[Installing Docker]]
+* [[gMSA Configuration]]
