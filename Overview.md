@@ -1,21 +1,16 @@
 Creating Docker containers with PrtgDocker simple process that can be achieved as follows
 
-1. Create a Windows Server 2019 LTSC (1809, 17763.864)
-2. [[Install Docker]]
-3. Clone the PrtgDocker repo to your computer
-4. Copy any installers you'd like to containerize into the repo
-5. Run `New-PrtgBuild` to create an *image* encapsulating the PRTG installation you'd like to run
-6. Run `New-PrtgContainer` to create a *container* out of your previously created *image* that actually runs the instance of PRTG
+1. Create a Windows Server 2019 LTSC (1809, 17763.864) VM with at least 6gb RAM
+2. Install Docker ¹
+3. Clone this repo to your server (`git clone https://github.com/lordmilko/PrtgDocker`)
+4. Place any installers you wish to containerize into the repo
+5. Open `build.cmd` and run the following commands
 
-```powershell
-git clone https://github.com/lordmilko/PrtgDocker
-
-cd PrtgDocker
-build.cmd
-
-New-PrtgBuild
-New-PrtgContainer
-```
+   ```powershell
+   New-PrtgBuild
+   New-PrtgContainer
+   ```
+6. Visit `http://<hostname>:8080` in your web browser!
 
 When attempting to containerize the PRTG Core Server, it is important to note that the Docker host that is building the image must be assigned at least 6gb RAM. PRTG automatically installs the 64-bit version of the PRTG Core Server when it detects you have at least 6gb RAM, which is required due to the use of the Themida anti-cracking software in PRTG 16.4.28+, which causes any 32-bit executables protected with this software to crash inside of a container. As of writing, PRTG Remote Probes do not use Themida, and only come in 32-bit versions, so the amount of RAM assigned to the server when building probes is irrelevant.
 
