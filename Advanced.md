@@ -2,6 +2,7 @@
 * [Custom Sensors Redirection](#custom-sensors-redirection)
 * [Credential Spec / Active Directory Authentication](#credential-spec--active-directory-authentication)
 * [Image Compatibility](#image-compatibility)
+    * [Windows Updates](#windows-updates)
 * [Hyper-V Isolation](#hyper-v-isolation)
 
 ## Custom Sensors Redirection
@@ -42,6 +43,35 @@ PRTG is compatible with both Windows Server 2016 and 2019 based images when util
 automatically install the required fonts (Arial and Tahoma) required for PRTG's chart drawing library (Chart Director) that have been stripped from the base installation.
 
 Attempting to use the 32-bit version of `PRTG Server` will cause immediate crashes upon starting when utilizing any version of PRTG using Themida anti-cracking software (PRTG [16.4.28+](https://www.paessler.com/prtg/history/prtg-16#16.4.28)).
+
+### Windows Updates
+
+If you've downloaded a Windows Server Core base image after February 11, 2020, please note that these images are incompatible with the version of Server 2016 and Server 2019 that is installed out of the box. In order to successfully install PRTG in these images, please make sure the version of Windows on your Docker host is *at least* higher than the February 11, 2020 update.
+
+To check whether your Docker Host is up to date, run the following command to check the version of Windows installed on the host
+
+```cmd
+C:\> winver
+
+Microsoft Windows Server
+Version 1607 (OS Build 14393.2248)
+...
+```
+
+If you've already attempt to run `New-PrtgBuild` or have run `docker pull` on the appropriate Server Core LTSC image already, you can inspect the version of the image to compare it with the version of your Docker host
+
+```cmd
+C:\> docker inspect mcr.microsoft.com/windows/servercore:ltsc2016 -f "{{.OsVersion}}"
+
+10.0.14393.3930
+```
+
+To find out what update each version correspond to, simply Google the build number. In this scenario, we can see that while the container image is running the September 8, 2020 update, the host is only running the May 8, 2018 update, so will likely encounter issues when attempting to install PRTG inside of Docker.
+
+For more information please see the following articles
+
+* [Host and Container Version Compatibility](https://docs.microsoft.com/en-us/virtualization/windowscontainers/deploy-containers/update-containers#host-and-container-version-compatibility)
+* [You might encounter issues when using Windows Server containers with the February 11, 2020 security update release](https://support.microsoft.com/en-us/help/4542617/you-might-encounter-issues-when-using-windows-server-containers-with-t)
 
 ## Hyper-V Isolation
 
