@@ -23,3 +23,5 @@ Install-Package -Name docker -ProviderName DockerMsftProvider -Verbose
 When the `docker` package is installed this time, it will see the package has already been downloaded and will use it without re-downloading it.
 
 3. Restart your server Docker was installed on
+
+4. Test that the *Docker Engine* service automatically starts whenever you restart the computer. If not, you may wish to consider changing it to *Automatic (Delayed Start)*
