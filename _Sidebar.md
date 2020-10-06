@@ -4,6 +4,7 @@ User Guide
     * [[Server]]
     * [[Probe]]
 * [[Advanced]]
+* [[Image Compatibility]]
 * [Tips & Tricks](Tips-&-Tricks)
 
 Setup
