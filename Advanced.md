@@ -46,7 +46,7 @@ Attempting to use the 32-bit version of `PRTG Server` will cause immediate crash
 
 ### Windows Updates
 
-If you've downloaded a Windows Server Core base image after February 11, 2020, please note that these images are incompatible with the version of Server 2016 and Server 2019 that is installed out of the box. In order to successfully install PRTG in these images, please make sure the version of Windows on your Docker host is *at least* higher than the February 11, 2020 update.
+If you've downloaded a Windows Server Core base image after February 11, 2020, please note that these images are incompatible with the version of Server 2016 and Server 2019 that is installed out of the box. In order to successfully install PRTG in these images, please make sure the version of Windows on your Docker host is *at least* higher than the February 11, 2020 update. If there is an issue with your Docker host and/or container version, you may find that the PRTG installer will fail with error code -1073741511.
 
 To check whether your Docker Host is up to date, run the following command to check the version of Windows installed on the host
 
