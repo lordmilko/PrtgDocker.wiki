@@ -3,7 +3,7 @@ automatically install the required fonts (Arial and Tahoma) required for PRTG's 
 
 Attempting to use the 32-bit version of `PRTG Server` will cause immediate crashes upon starting when utilizing any version of PRTG using Themida anti-cracking software (PRTG [16.4.28+](https://www.paessler.com/prtg/history/prtg-16#16.4.28)).
 
-Due to the way that Docker for Windows works, the version of Windows running within a container must roughly match the version of Windows running outside of the container. This requirement can be circumvented however through the use of Hyper-V. For more information please see [Hyper-V Isolation](Advanced#hyper-v-isolation)
+Due to the way that Docker for Windows works, the version of Windows running within a container must roughly match the version of Windows running outside of the container. This requirement can be circumvented however through the use of Hyper-V. For more information please see [Hyper-V Isolation](Advanced#hyper-v-isolation).
 
 ### Windows Updates
 
