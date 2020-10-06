@@ -5,7 +5,7 @@
 
 ## Probe
 
-PRTG Remote Probes can be created by simply invoking `New-PrtgBuild` and `New-PrtgContainer` with the additional `-Probe` parameter. In practice however, there are a number of additional parameters you may wish to take into account (in particular when instantiating containers).
+After cloning the *PrtgDocker* repo to your computer and placing an installer under the repo path, PRTG Remote Probes can be created by simply invoking `New-PrtgBuild` and `New-PrtgContainer` with the additional `-Probe` parameter from the `build.cmd` PowerShell prompt. In practice however, there are a number of additional parameters you may wish to take into account (in particular when instantiating containers).
 
 ### Image Creation
 
