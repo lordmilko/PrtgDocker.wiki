@@ -57,7 +57,7 @@ The following table describes the parameters that can be specified to `New-PrtgC
 | `-CredentialSpec`        | `False`     | Specifies that a [Credential Spec](credential-spec--active-directory-authentication) should be used for Active Directory authentication within the container |
 | `-CredentialSpecAccount` | `null`      | Specifies the account to use for creating a credential spec if one doesn't already exist                 |
 | `-AdditionalArgs`        | `null`      | Specifies additional args to be added to the call to `docker run`                                        |
-| `-RestartPolicy`        | `Always`      | Specifies the circumstances under which the container should automatically be restarted. Possible values: `Always`, `OnFailure`, `UnlessStopped`, None                                        |
+| `-RestartPolicy`         | `Always`    | Specifies the circumstances under which the container should automatically be restarted. Possible values: `Always`, `OnFailure`, `UnlessStopped`, None |
 | `-Tag`                   | `*`         | Specifies the tag of the PRTG Probe `-Repository` to create a container for.                             |
 | `-Repository`            | `prtgprobe` | Specifies the repository containing the `-Tag` to create a container for                                 |
 | `-Interactive`           | `False`     | Specifies that the container should be launched in interactive mode, allowing you to see the console     |
@@ -88,4 +88,4 @@ As containerized PRTG Probes store their entire config in the registry (which wo
 
 Like PRTG Core Server containers, PRTG Probe containers automatically stop when the `PRTG Probe.exe` process is terminated and remains terminated after a 10 second delay. When the PRTG Probe container finally exits, it will export its current registry config to disk so it is ready to be re-imported the next time the container starts up.
 
-To avoid duplicating your custom sensors between probes, it is recommended to redirect your *Custom Sensors* folder to a common network share. For more information on redirecting the *Custom Sensors* folder, please see [Custom Sensors Redirection](Advanced#custom-sensors-redirection).
+When `-Volume` is specified, *PrtgDocker* automatically redirects your *Custom Sensors* folder to your volume (`C:\ProgramData\docker\volumes\<containerName>\_data`) to allow adding and persisting files from within the Docker host's filesystem. To avoid duplicating your custom sensors between probes, it is recommended to redirect your *Custom Sensors* folder to a common network share. For more information on redirecting the *Custom Sensors* folder, please see [Custom Sensors Redirection](Advanced#custom-sensors-redirection).
