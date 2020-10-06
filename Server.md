@@ -33,11 +33,11 @@ The following table describes the parameters that can be specified to `New-PrtgB
 | ----------------- | ----------- | ----------------------------------------------------------------------------------------------------------- |
 | `-Name`          | `*`     | Wildcard specifying the installers to process                                                    |
 | `-Path`          | `$PSScriptRoot`     | Path to the folder containing the installers to process                               |
+| `-BaseImage`      | `ltsc2019`  | Specifies the base image to use for the image (ltsc2016, ltsc2019, etc)                                     |
 | `-AdditionalArgs` | `null`      | Specifies additional args to be added to the call to `docker build`                                         |
 | `-SkipExisting`   | `False`     | Specifies that PRTG installers that already have images should be skipped                                   |
 | `-Force`          | `False`     | Specifies to force rebuild Docker images without using the build cache                                      |
 | `-HyperV`         | `False`     | Specifies that the image should be built using [Hyper-V isolation](Advanced#hyper-v-isolation)              |
-| `-BaseImage`      | `ltsc2019`  | Specifies the base image to use for the image (ltsc2016, ltsc2019, etc)                                     |
 | `-PrtgEmail`      | `prtg@example.com` | Specifies the email address to use for the PRTG Administrator account                               |
 | `-LicenseName`    | `prtgtrial` | Specifies name of the user the license is assigned to                                                      |
 | `-LicenseKey`     | Trial Key   | Specifies the license key to use for the installation                                                      |
