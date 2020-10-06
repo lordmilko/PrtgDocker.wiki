@@ -20,7 +20,7 @@ The following table describes the parameters that can be specified to `New-PrtgB
 | Parameter         | Default     | Description                                                                                                 |
 | ----------------- | ----------- | ----------------------------------------------------------------------------------------------------------- |
 | `-Probe`          | `False`     | Specifies that a PRTG Remote Probe image should be built                                                    |
-| `-BaseImage`      | `ltsc2019`  | Specifies the base image to use for the image (ltsc2016, ltsc2016, etc)                                     |
+| `-BaseImage`      | `ltsc2019`  | Specifies the base image to use for the image (ltsc2016, ltsc2019, etc)                                     |
 | `-AdditionalArgs` | `null`      | Specifies additional args to be added to the call to `docker build`                                         |
 | `-Force`          | `False`     | Specifies to force rebuild Docker images without using the build cache                                      |
 | `-HyperV`         | `False`     | Specifies that the image should be built using [Hyper-V isolation](Advanced#hyper-v-isolation)              |
