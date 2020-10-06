@@ -19,7 +19,7 @@ Creating Docker containers with PrtgDocker simple process that can be achieved a
    ```
 6. Visit `http://<hostname>:8080` in your web browser!
 
-When attempting to containerize the PRTG Core Server, it is important to note that the Docker host that is building the image must be assigned at least 6gb RAM. PRTG automatically installs the 64-bit version of the PRTG Core Server when it detects you have at least 6gb RAM, which is required due to the use of the Themida anti-cracking software in PRTG 16.4.28+, which causes any 32-bit executables protected with this software to crash inside of a container. As of writing, PRTG Remote Probes do not use Themida, and only come in 32-bit versions, so the amount of RAM assigned to the server when building probes is irrelevant.
+When attempting to containerize the PRTG Core Server, it is important to note that the Docker host that is building the image must be assigned at least 6gb RAM. PRTG automatically installs the 64-bit version of the PRTG Core Server when it detects you have at least 6gb RAM, which is required due to the use of the Themida anti-cracking software in PRTG 16.4.28+ (which causes any 32-bit executables protected with this software to crash inside of a container). As of writing, PRTG Remote Probes do not use Themida, and only come in 32-bit versions, so the amount of RAM assigned to the server when building probes is irrelevant.
 
 Images you've built with `New-PrtgBuild` can easily be identified via `Get-PrtgImage`, which provides a lightweight wrapper around `docker image ls` allowing you to use PowerShell magic to quickly identify images of interest
 
