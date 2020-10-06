@@ -7,7 +7,7 @@
 
 Creating Docker containers with PrtgDocker simple process that can be achieved as follows
 
-1. Create a Windows Server 2019 LTSC (1809, 17763.864) VM with at least 6gb RAM and apply the latest updates ([very important](https://github.com/lordmilko/PrtgDocker/wiki/Advanced#windows-updates))
+1. Create a Windows Server 2019 LTSC (1809, 17763.864) VM with at least 6gb RAM and apply the latest updates ([very important](https://github.com/lordmilko/PrtgDocker/wiki/Image-Compatibility#windows-updates))
 2. [Install Docker](Installing-Docker)
 3. Clone this repo to your server (`git clone https://github.com/lordmilko/PrtgDocker`)
 4. Place any installers you wish to containerize into the repo
