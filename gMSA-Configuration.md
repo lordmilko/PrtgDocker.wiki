@@ -97,6 +97,8 @@ To truly test that the gMSA is working, create a PRTG Probe container with a `-C
    nltest /sc_verify:contoso.local
    ```
 
+   Note that the above command will indicate an error on Server 2016 images unless `-AdditionalArgs "--hostname","container_gmsa"` is specified to `New-PrtgContainer`. In practice, I have not noticed any issues with `nltest` not working, as long as everything else does work properly
+
 4. Verify you've received a Kerberos ticket
 
    ```cmd
