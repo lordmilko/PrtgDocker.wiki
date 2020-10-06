@@ -31,7 +31,7 @@ Get-PrtgImage 20*
 Get-PrtgImage -Repository prtgprobe
 ```
 
-For more information about the various options available when creating PRTG Server Cores and Probes, please see the relevant sections for each
+For more information about the various options available when creating PRTG Server Cores and Probes, please see the following sections
 
 * [[Server]]
 * [[Probe]]
