@@ -7,6 +7,8 @@
 
 After cloning the *PrtgDocker* repo to your computer and placing an installer under the repo path, PRTG Remote Probes can be created by simply invoking `New-PrtgBuild` and `New-PrtgContainer` with the additional `-Probe` parameter from the `build.cmd` PowerShell prompt. In practice however, there are a number of additional parameters you may wish to take into account (in particular when instantiating containers).
 
+Note: there are a number of important considerations to take into account when using Docker Probes. For more information please see [Migrating to Docker Probes](Tips-&-Tricks#migrating-to-docker-probes).
+
 ### Image Creation
 
 PRTG Probe images can be created by specifying the `-Probe` parameter to `New-PrtgBuild`. When building PRTG Probes, simply place a *single* PRTG Probe installer in the *PrtgDocker* folder, then run
@@ -79,6 +81,8 @@ function New-PrtgContainerEx($name)
     New-PrtgContainer -Probe -Name $name -Server prtg.example.com -Volume -CredentialSpec -CredentialSpecAccount container_gmsa -CustomSensorsPath "\\fs-1.contoso.local\CustomSensors"
 }
 ```
+
+Note: there are a number of important considerations to take into account when using Docker Probes. For more information please see [Migrating to Docker Probes](Tips-&-Tricks#migrating-to-docker-probes).
 
 ### Config Management
 
