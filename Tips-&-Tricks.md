@@ -10,6 +10,8 @@ Because Docker Probes are not technically part of your domain, a number of chall
 
 ### DNS Resolution
 
+If you have any devices on your probe that 
+
 ### Custom Script Security Contexts
 
 EXE/XML Advanced custom sensors have the option of running in the security context of the PRTG Probe service, or the Windows account defined on the device. As containerized probes are not on the domain however, you will get an access denied error from PRTG when it attempts to run your script.
