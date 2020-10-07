@@ -10,7 +10,15 @@ Because Docker Probes are not technically part of your domain, a number of chall
 
 ### DNS Resolution
 
-If you have any devices on your probe that 
+If you have any devices on your probe that use the short NETBIOS name of a device, you will find that these names can no longer be resolved under your Docker Probe, as the Docker container is not on your domain and does not know about your network's DNS search suffix. To work around this, you'll need to modify all of your devices to use the fully qualified domain name instead of the DNS short name.
+
+This can be done easily by using [PrtgAPI](https://github.com/lordmilko/PrtgAPI)
+
+```powershell
+# For every device that is not using an FQDN, set the IPv4 Host address to <hostAddress>.<domain>
+# For hosts that are using an IP Address instead of a hostname, modify the script to filter these out or fix these up manually afterwards
+Get-Probe "New York 1" | Get-Device | where Host -notlike "*.$env:userdnsdomain" | foreach { $_ | Set-ObjectProperty -Host "$($_.Host).$env:userdnsdomain" }
+```
 
 ### Custom Script Security Contexts
 
