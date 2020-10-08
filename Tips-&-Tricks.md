@@ -102,6 +102,13 @@ The following lists some common commands that you should be aware of when attemp
 * `docker <command> (docker container ls -qa)`: Performs a command for *all* containers on your system
 * `docker inspect <nameOrId>`: inspects the configuration of the container with the specified name or ID
 
+You can also migrate images between servers with the following
+
+* `docker save <nameOrId> -o <file>`: exports an image to a file
+* `docker load -i <file>`: imports an image from a file
+
+As the Windows Base image layers take a significant time to compress/extract however, it can be often much faster to just rebuild the image with `New-PrtgBuild`.
+
 ### Troubleshooting
 
 * `docker exec -it <nameOrId> powershell`: Opens a PowerShell prompt inside of a running container with a specified name or ID
