@@ -23,7 +23,7 @@ Note that while specifying `-CustomSensorsPath` will allow your *Custom Sensors*
 
 ## Credential Spec / Active Directory Authentication
 
-Docker containers can authenticate to network resources in most contexts (with some [exclusions](https://github.com/lordmilko/PrtgDocker/wiki/Tips-&-Tricks#custom-script-security-contexts)) using Active Directory credentials via the use of a [Group Managed Service account (gMSA)](gMSA-Configuration). Once a gMSA has been created for your domain and your Docker hosts have been configured to use it, individual containers can take advantage of gMSA accounts via the use of a *credential spec* configuration file. *PrtgDocker* can automatically create credential specs for you and pass them in the arguments to `docker run` via the `-CredentialSpec` and `-CredentialSpecAccount` parameters
+Docker containers can authenticate to network resources in most contexts (with some [caveats](https://github.com/lordmilko/PrtgDocker/wiki/Tips-&-Tricks#custom-script-security-contexts)) using Active Directory credentials via the use of a [Group Managed Service account (gMSA)](gMSA-Configuration). Once a gMSA has been created for your domain and your Docker hosts have been configured to use it, individual containers can take advantage of gMSA accounts via the use of a *credential spec* configuration file. *PrtgDocker* can automatically create credential specs for you and pass them in the arguments to `docker run` via the `-CredentialSpec` and `-CredentialSpecAccount` parameters
 
 ```powershell
 New-PrtgContainer -Probe -Name "New York 1" -CredentialSpec -CredentialSpecAccount container_gmsa
