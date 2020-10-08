@@ -91,12 +91,12 @@ The following lists some common commands that you should be aware of when attemp
 * `docker image ls`: List all images on your system
 * `docker rm <repoAndTagOrId>`: Removes the container with the specified repository and tag or ID
 
-You can also migrate images between servers with the following
+Images can be copied between servers with the following
 
 * `docker save <nameOrId> -o <file>`: exports an image to a file
 * `docker load -i <file>`: imports an image from a file
 
-As the Windows Base image layers take a significant time to compress/extract however, it can be often much faster to just rebuild the image with `New-PrtgBuild`.
+As the Windows Base image layers take a significant time to compress/extract however, it can be often much faster to just rebuild the image on each server with `New-PrtgBuild`.
 
 ### Containers
 
