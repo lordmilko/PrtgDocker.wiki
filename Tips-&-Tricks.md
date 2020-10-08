@@ -8,6 +8,10 @@ Because Docker Probes are not technically part of your domain, a number of chall
 
 ### Adding Custom Sensors
 
+Normally to install custom sensors on a PRTG Probe, you would need access to the folder *C:\Program Files (x86)\PRTG Network Monitor\Custom Sensors*. When using PRTG inside a container, this is no longer as easy to do.
+
+*PrtgDocker* solves this problem for you by automatically redirecting the *Custom Sensors* folder to either an external UNC path or a path that can be mapped to a volume. For more information please see [Custom Sensors Redirection](https://github.com/lordmilko/PrtgDocker/wiki/Advanced#custom-sensors-redirection)
+
 ### DNS Resolution
 
 If you have any devices on your probe that use the short NETBIOS name of a device, you will find that these names can no longer be resolved under your Docker Probe, as the Docker container is not on your domain and does not know about your network's DNS search suffix. To work around this, you'll need to modify all of your devices to use the fully qualified domain name instead of the DNS short name.
