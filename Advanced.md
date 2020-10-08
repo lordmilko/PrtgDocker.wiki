@@ -29,7 +29,7 @@ Docker containers can authenticate to network resources in most contexts (with [
 New-PrtgContainer -Probe -Name "New York 1" -CredentialSpec -CredentialSpecAccount container_gmsa
 ```
 
-When `-CredentialSpec` is specified, *PrtgDocker* will attempt to locate a credential spec based on the `-Name` that was specified for the container (in this case, the credential spec would be called `new_york_1`). If a `-Name` was not specified, `New-PrtgContainer` will throw an exception. If a credential spec with the desired name could not be found, *PrtgDocker* will helpfully create one for you based on the specified `-CredentialSpecAccount`. If a credential spec could not be found and `-CredentialSpecAccount` was not specified, `New-PrtgContainer` will throw an exception.
+When `-CredentialSpec` is specified, *PrtgDocker* will attempt to locate a credential spec based on the `-Name` that was specified for the container (in this case, the credential spec would be called `new_york_1`). If a `-Name` was not specified in conjunction with `-CredentialSpec`, `New-PrtgContainer` will throw an exception. If a credential spec with the desired name could not be found, *PrtgDocker* will helpfully create one for you based on the specified `-CredentialSpecAccount`. If a credential spec could not be found and `-CredentialSpecAccount` was not specified, `New-PrtgContainer` will throw an exception.
 
 If you don't like how *PrtgDocker* handles credential specs, you can take over this process yourself and specify the Docker credential spec arguments as `-AdditionalArgs` to `New-PrtgContainer`.
 
