@@ -26,7 +26,7 @@ Get-Probe "New York 1" | Get-Device | where Host -notlike "*.$env:userdnsdomain"
 
 ### Custom Script Security Contexts
 
-EXE/XML Advanced custom sensors have the option of running in the security context of the PRTG Probe service, or the Windows account defined on the device. As containerized probes are not on the domain however, you will get an access denied error from PRTG when it attempts to run your script.
+EXE/XML Advanced custom sensors have the option of running in the security context of the PRTG Probe service, or the Windows account defined on the device. As containerized probes are not on the domain however, you will get an access denied error from PRTG when it attempts to run your script, even if your container is using a [gMSA](https://github.com/lordmilko/PrtgDocker/wiki/gMSA-Configuration).
 
 To work around this, you can change all of the affected sensors to use the security context of the probe service. You can easily do this for multiple sensors by using [PrtgAPI](https://github.com/lordmilko/PrtgAPI).
 
