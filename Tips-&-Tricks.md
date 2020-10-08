@@ -91,6 +91,13 @@ The following lists some common commands that you should be aware of when attemp
 * `docker image ls`: List all images on your system
 * `docker rm <repoAndTagOrId>`: Removes the container with the specified repository and tag or ID
 
+You can also migrate images between servers with the following
+
+* `docker save <nameOrId> -o <file>`: exports an image to a file
+* `docker load -i <file>`: imports an image from a file
+
+As the Windows Base image layers take a significant time to compress/extract however, it can be often much faster to just rebuild the image with `New-PrtgBuild`.
+
 ### Containers
 
 * `docker container ls`: List all *running* containers on your system
@@ -101,13 +108,6 @@ The following lists some common commands that you should be aware of when attemp
 * `docker <command> (docker container ls -q)`: Performs a command for all *running* containers on your system
 * `docker <command> (docker container ls -qa)`: Performs a command for *all* containers on your system
 * `docker inspect <nameOrId>`: inspects the configuration of the container with the specified name or ID
-
-You can also migrate images between servers with the following
-
-* `docker save <nameOrId> -o <file>`: exports an image to a file
-* `docker load -i <file>`: imports an image from a file
-
-As the Windows Base image layers take a significant time to compress/extract however, it can be often much faster to just rebuild the image with `New-PrtgBuild`.
 
 ### Troubleshooting
 
