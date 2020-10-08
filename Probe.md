@@ -53,7 +53,7 @@ The following table describes the parameters that can be specified to `New-PrtgC
 | ------------------------ | ----------- | -------------------------------------------------------------------------------------------------------- |
 | `-Probe`                 | `False`     | Specifies that a PRTG Remote Probe container should be built                                             |
 | `-Name`                  | `null`      | Specifies the name to assign both the container and the probe itself within PRTG                         |
-| `-ServerUrl`             | `null`      | Specifies the URL of the PRTG Network Monitor server the probe should connect to                         |
+| `-ServerUrl`             | `null`      | Specifies the URL of the PRTG Network Monitor server the probe should connect to (**this should always be the same server you downloaded the PRTG Probe Installer from**) |
 | `-Volume`                | `False`     | Specifies that a volume should be created for the container                                              |
 | `-CustomSensorsPath`     | `null`      | Specifies a custom UNC path to [redirect the *Custom Sensors* folder](Advanced#custom-sensors-redirection) to                                   |
 | `-CredentialSpec`        | `False`     | Specifies that a [Credential Spec](credential-spec--active-directory-authentication) should be used for Active Directory authentication within the container |
