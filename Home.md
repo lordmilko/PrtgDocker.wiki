@@ -1,4 +1,4 @@
-## Welcome to the PrtgDocker!
+## Welcome to PrtgDocker!
 
 The PrtgDocker project provides a PowerShell library for building and running PRTG Core Servers and remote probes inside of a containerized Docker environment.
 
