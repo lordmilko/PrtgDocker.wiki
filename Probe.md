@@ -86,7 +86,7 @@ Note: there are a number of important considerations to take into account when u
 
 ### Config Management
 
-To prevent the probe that is instantiated the build process from connecting to your PRTG Server, *PrtgDocker* automatically renames the PRTG Probe installer from *PRTG_Remote_Probe_Installer_for_prtg.example.com_with_key_{12345678}.exe* to *PRTG_Remote_Probe_Installer_for_localhost_with_key_{12345678}.exe* and then removes all identifying attributes of this probe (excluding the Access Key), providing you with a template that is ready to be duplicated for use with your PRTG Server.
+To prevent the probe that is instantiated the build process from connecting to your PRTG Server, *PrtgDocker* automatically renames the PRTG Probe installer from *PRTG_Remote_Probe_Installer_for_prtg.example.com_with_key_{12345678}.exe* to *PRTG_Remote_Probe_Installer_for_localhost_with_key_{12345678}.exe* and then removes all identifying attributes of this probe (excluding the Access Key) from the registry, providing you with a template that is ready to be duplicated for use with your PRTG Server.
 
 As containerized PRTG Probes store their entire config in the registry (which would be lost upon the container restarting) and do not provide access to the GUI based *PRTG Administration Tool*, *PrtgDocker* PRTG Probes automatically backup and restore their registry config the container volume, by default located at `C:\ProgramData\docker\volumes\<containerName>\_data\config.reg`. If this file is modified while its probe is running, the probe will automatically stop the probe service, import the config, then restart the service so your changes can be applied.
 
