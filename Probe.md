@@ -73,7 +73,7 @@ Unlike with `New-PrtgBuild`, *most* of the parameters to `New-PrtgContainer` are
 * `-CustomSensorsPath` allows you to redirect the *Custom Sensors* folder in Program Files to a common network location. If you plan on using any Custom Sensors, this is highly recommended to eliminate the need to copy and paste multiple copies of your sensors everywhere
 * `-CredentialSpec` and `-CredentialSpecAccount` allow your container to use Active Directory authentication, which is required when using a `-CustomSensorsPath`
 
-Once you plug in your `-ServerUrl`, `-CredentialSpecAccount` and `-CustomSensorsPath`, the only variable every time is going to be the `-Name`. For convenience, you may wish to wrap this up in a function of your own, that you can potentially add to the copy of `PrtgDocker.ps1` that you use in your environment.
+Once you plug in your `-ServerUrl`, `-CredentialSpecAccount` and `-CustomSensorsPath`, the only variable every time you create a new probe is going to be the `-Name`. For convenience, you may wish to wrap this up in a function of your own, that you can potentially add to the copy of `PrtgDocker.ps1` that you use in your environment.
 
 ```powershell
 function New-PrtgContainerEx($name)
