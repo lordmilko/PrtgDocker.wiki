@@ -59,7 +59,7 @@ The following table describes the parameters that can be specified to `New-PrtgC
 | `-CredentialSpec`        | `False`     | Specifies that a [Credential Spec](credential-spec--active-directory-authentication) should be used for Active Directory authentication within the container |
 | `-CredentialSpecAccount` | `null`      | Specifies the account to use for creating a credential spec if one doesn't already exist                 |
 | `-AdditionalArgs`        | `null`      | Specifies additional args to be added to the call to `docker run`                                        |
-| `-RestartPolicy`         | `Always`    | Specifies the circumstances under which the container should automatically be restarted. Possible values: `Always`, `OnFailure`, `UnlessStopped`, None |
+| `-RestartPolicy`         | `Always`    | Specifies the circumstances under which the container should automatically be restarted. Possible values: `Always`, `OnFailure`, `UnlessStopped`, `None` |
 | `-Tag`                   | `*`         | Specifies the tag of the PRTG Probe `-Repository` to create a container for.                             |
 | `-Repository`            | `prtgprobe` | Specifies the repository containing the `-Tag` to create a container for                                 |
 | `-Interactive`           | `False`     | Specifies that the container should be launched in interactive mode, allowing you to see the console     |
