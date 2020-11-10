@@ -29,6 +29,8 @@ C:\> docker inspect mcr.microsoft.com/windows/servercore:ltsc2016 -f "{{.OsVersi
 
 To find out what update each version correspond to, simply Google the build number. In this scenario, we can see that while the container image is running the September 8, 2020 update, the host is only running the May 8, 2018 update, so will likely encounter issues when attempting to install PRTG inside of Docker.
 
+To remediate these issues, simply keep applying Windows Updates to your host system until it is up to date and the version reported by the system is newer than the version of the container image.
+
 For more information please see the following articles
 
 * [Host and Container Version Compatibility](https://docs.microsoft.com/en-us/virtualization/windowscontainers/deploy-containers/update-containers#host-and-container-version-compatibility)
