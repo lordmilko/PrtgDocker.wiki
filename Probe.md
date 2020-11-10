@@ -69,7 +69,7 @@ Unlike with `New-PrtgBuild`, *most* of the parameters to `New-PrtgContainer` are
 
 * `-Probe` specifies that we're creating a probe`
 * `-Name` and `-ServerUrl` inform the PRTG Probe of both the name it should give itself, and the address of the PRTG Server it should connect to
-* `-Volume` ensures that your PRTG Probe config is saved, and that your PRTG Core Server recognizes it as an existing probe when the container is next restarted
+* `-Volume` ensures that your PRTG Probe config is saved, and that your PRTG Core Server recognizes it as an existing probe when the container is ever recreated
 * `-CustomSensorsPath` allows you to redirect the *Custom Sensors* folder in Program Files to a common network location. If you plan on using any Custom Sensors, this is highly recommended to eliminate the need to copy and paste multiple copies of your sensors everywhere
 * `-CredentialSpec` and `-CredentialSpecAccount` allow your container to use Active Directory authentication, which is required when using a `-CustomSensorsPath`
 
