@@ -56,7 +56,7 @@ The following table describes the parameters that can be specified to `New-PrtgC
 | `-ServerUrl`             | `null`      | Specifies the URL of the PRTG Network Monitor server the probe should connect to (**this should always be the same server you downloaded the PRTG Probe Installer from**) |
 | `-Volume`                | `False`     | Specifies that a volume should be created for the container                                              |
 | `-CustomSensorsPath`     | `null`      | Specifies a custom UNC path to [redirect the *Custom Sensors* folder](Advanced#custom-sensors-redirection) to                                   |
-| `-CredentialSpec`        | `False`     | Specifies that a [Credential Spec](credential-spec--active-directory-authentication) should be used for Active Directory authentication within the container |
+| `-CredentialSpec`        | `False`     | Specifies that a [Credential Spec](Advanced#credential-spec--active-directory-authentication) should be used for Active Directory authentication within the container |
 | `-CredentialSpecAccount` | `null`      | Specifies the account to use for creating a credential spec if one doesn't already exist                 |
 | `-AdditionalArgs`        | `null`      | Specifies additional args to be added to the call to `docker run`                                        |
 | `-RestartPolicy`         | `Always`    | Specifies the circumstances under which the container should automatically be restarted. Possible values: `Always`, `OnFailure`, `UnlessStopped`, `None` |
