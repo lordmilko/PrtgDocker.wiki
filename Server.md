@@ -42,7 +42,7 @@ The following table describes the parameters that can be specified to `New-PrtgB
 | `-LicenseName`    | `prtgtrial` | Specifies name of the user the license is assigned to                                                      |
 | `-LicenseKey`     | Trial Key   | Specifies the license key to use for the installation                                                      |
 | `-Credential`     | `null`      | Specifies the credential to use to connect to the Docker host when `$env:DOCKER_HOST` is specified on a remote workstation         |
-| `-Repository`     | `prtgprobe` | Repository to use for the image                                                                             |
+| `-Repository`     | `prtg`      | Repository to use for the image                                                                             |
 | `-Server`         | `False`     | Specifies that large files should be passed to the build over a web server (reducing the size of the image) |
 
 For most users, only the parameters `-Name`, `-Path` and `-AdditionalArgs` will be of interest. For a stock build on Windows Server 2019 with a single installer copied to the repo root, no parameters are required.
