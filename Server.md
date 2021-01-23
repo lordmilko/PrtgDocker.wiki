@@ -64,8 +64,8 @@ The following table describes the parameters that can be specified to New-PrtgCo
 | `-Tag`                   | `*`         | Specifies the tag of the image to create a container from. Wildcards can be used, however if multiple candidates are found an exception is thrown |
 | `-Name`                  | `null`      | Specifies the name to assign the container                                                               |
 | `-Volume`                | `False`     | Specifies that a volume should be created for the container                                              |
-| `-Port`                  | `8080:80` | Specifies the ports to expose on the host and how they should redirect to the container                    |
-| `-Repository`            | `prtgprobe` | Specifies the repository containing the `-Tag` to create a container for                                 |
+| `-Port`                  | `8080:80`   | Specifies the ports to expose on the host and how they should redirect to the container                    |
+| `-Repository`            | `prtg`      | Specifies the repository containing the `-Tag` to create a container for                                 |
 | `-Interactive`           | `False`     | Specifies that the container should be launched in interactive mode, allowing you to see the console     |
 | `-HyperV`                | `False`     | Specifies that the container should run using [Hyper-V isolation](Advanced#hyper-v-isolation)            |
 | `-CustomSensorsPath`     | `null`      | Specifies a custom UNC path to [redirect the *Custom Sensors* folder](Advanced#custom-sensors-redirection) to                                   |
