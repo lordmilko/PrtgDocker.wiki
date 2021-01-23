@@ -19,9 +19,8 @@ If you have any devices on your probe that use the short NETBIOS name of a devic
 This can be done easily by using [PrtgAPI](https://github.com/lordmilko/PrtgAPI)
 
 ```powershell
-# For every device that is not using an FQDN, set the IPv4 Host address to <hostAddress>.<domain>
-# For hosts that are using an IP Address instead of a hostname, modify the script to filter these out or fix these up manually afterwards
-Get-Probe "New York 1" | Get-Device | where Host -notlike "*.$env:userdnsdomain" | foreach { $_ | Set-ObjectProperty -Host "$($_.Host).$env:userdnsdomain" }
+# For every device that is not using an FQDN or an IP Address, set the IPv4 Host address to <hostAddress>.<domain>
+Get-Probe "New York 1" | Get-Device | where { $_.Host -notlike "*.$env:userdnsdomain" -and $_.Host -notlike "*.*.*.*" } | foreach { $_ | Set-ObjectProperty -Host "$($_.Host).$env:userdnsdomain" }
 ```
 
 ### Custom Script Security Contexts
