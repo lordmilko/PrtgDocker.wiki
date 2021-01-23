@@ -82,7 +82,7 @@ To truly test that the gMSA is working, create a PRTG Probe container with a `-C
    New-PrtgContainer -Probe -Name "New York 1" -Server prtg.example.com -Volume -CredentialSpec -CredentialSpecAccount container_gmsa -CustomSensorsPath "\\fs-1.contoso.local\CustomSensors"
    ```
 
-2. Connect to your container and attempt to list the contents of the *Custom Sensors* folder
+2. Connect to your container (via [docker exec](Tips-&-Tricks#containers)) and attempt to list the contents of the *Custom Sensors* folder
 
    ```cmd
    cd "C:\Program Files (x86)\PRTG Network Monitor\Custom Sensors\"
