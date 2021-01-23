@@ -111,3 +111,4 @@ As the Windows Base image layers take a significant time to compress/extract how
 ### Troubleshooting
 
 * `docker exec -it <nameOrId> powershell`: Opens a PowerShell prompt inside of a running container with a specified name or ID
+* `docker logs <nameOrId>`: Shows the output that has been emitted from *PrtgDocker* to the console of the Docker container
