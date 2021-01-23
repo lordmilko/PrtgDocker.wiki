@@ -17,7 +17,7 @@ New-PrtgContainer -Probe -CustomSensorsPath "\\fs-1.consoto.local\CustomSensors"
 
 When `-CustomSensorsPath` is specified, the original symlink on `C:\Program Files (x86)\PRTG Network Monitor\Custom Sensors` is replaced with a new symlink to the external UNC path you specified.
 
-It is important to note that your *Custom Sensors* UNC path **must use the fully qualified domain name of the target server**. i.e. make sure you specify ``\\fs-1.contso.local\CustomSensors`` and **not** `\\fs-1\CustomSensors`. Your container will not know how to resolve your server's short name by default. Unless you know how to make DNS search domain resolution work, I recommend just specifying the FQDN to avoid any issues.
+It is important to note that your *Custom Sensors* UNC path **must use the fully qualified domain name of the target server**. i.e. make sure you specify ``\\fs-1.contso.local\CustomSensors`` and **not** `\\fs-1\CustomSensors`. Your container will not know how to resolve your server's short name by default. Unless you know how to make DNS search domain resolution work inside of Docker, I recommend just specifying the FQDN to avoid any issues.
 
 Note that while specifying `-CustomSensorsPath` will allow your *Custom Sensors* folder to *point* to an outside domain resource, in practice you will likely find that your container is unable to *authenticate* to this network resource, as containers are not part of the domain. To work around this issue, please see the [Credential Spec](#credential-spec--active-directory-authentication) section.
 
