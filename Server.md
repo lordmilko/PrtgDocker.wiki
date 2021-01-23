@@ -72,7 +72,7 @@ The following table describes the parameters that can be specified to New-PrtgCo
 | `-CredentialSpec`        | `False`     | Specifies that a [Credential Spec](credential-spec--active-directory-authentication) should be used for Active Directory authentication within the container |
 | `-CredentialSpecAccount` | `null`      | Specifies the account to use for creating a credential spec if one doesn't already exist                 |
 | `-AdditionalArgs`        | `null`      | Specifies additional args to be added to the call to `docker run`                                        |
-| `-RestartPolicy`         | `Always`    | Specifies the circumstances under which the container should automatically be restarted. Possible values: `Always`, `OnFailure`, `UnlessStopped`, None |
+| `-RestartPolicy`         | `Always`    | Specifies the circumstances under which the container should automatically be restarted. Possible values: `Always`, `OnFailure`, `UnlessStopped`, `None` |
 
 PRTG Core Server containers periodically check the health of the `PRTG Server` process, once every second. PRTG Core Server containers automatically stop when the `PRTG Server.exe` process is terminated and remains terminated after a 10 second delay.
 
