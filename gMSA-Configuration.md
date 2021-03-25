@@ -76,7 +76,7 @@ If you followed these instructions correctly, your Docker gMSA account should no
 
 To truly test that the gMSA is working, create a PRTG Probe container with a `-CustomSensorsPath` and perform the diagnostics listed below.
 
-1. Create a new PRTG Probe container (if you haven't already) with the command, substituting the `-Name`, `-Server` and `-CustomSensorsPath` for the actual paths you want to use in your environment.
+1. Create a new PRTG Probe container (if you haven't already) with the following command, substituting the `-Name`, `-Server` and `-CustomSensorsPath` for the actual paths you want to use in your environment.
 
    ```powershell
    New-PrtgContainer -Probe -Name "New York 1" -Server prtg.example.com -Volume -CredentialSpec -CredentialSpecAccount container_gmsa -CustomSensorsPath "\\fs-1.contoso.local\CustomSensors"
