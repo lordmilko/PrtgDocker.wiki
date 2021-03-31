@@ -28,6 +28,7 @@ The following table describes the parameters that can be specified to `New-PrtgB
 | `-HyperV`         | `False`     | Specifies that the image should be built using [Hyper-V isolation](Advanced#hyper-v-isolation)              |
 | `-Repository`     | `prtgprobe` | Repository to use for the image                                                                             |
 | `-Server`         | `False`     | Specifies that large files should be passed to the build over a web server (reducing the size of the image) |
+| `-AdditionalInstallerArgs` | `null` | Specifies additional arguments to be specified to the probe installer when it is executed during the build process |
 
 For most users, only the parameters `-Probe`, `-BaseImage` and `-AdditionalArgs` will be of interest. For a stock build on Windows Server 2019 however, simply specifying the `-Probe` parameter will suffice.
 
