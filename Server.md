@@ -45,6 +45,7 @@ The following table describes the parameters that can be specified to `New-PrtgB
 | `-Repository`     | `prtg`      | Repository to use for the image                                                                             |
 | `-Server`         | `False`     | Specifies that large files should be passed to the build over a web server (reducing the size of the image) |
 | `-SkipTimeFix`    | `False`     | Specifies that `New-PrtgBuild` should not adjust the time on the build server for building out-of-date PRTG versions |
+| `-AdditionalInstallerArgs` | `null` | Specifies additional arguments to be specified to the PRTG installer when it is executed during the build process |
 
 For most users, only the parameters `-Name`, `-Path` and `-AdditionalArgs` will be of interest. For a stock build on Windows Server 2019 with a single installer copied to the repo root, no parameters are required.
 
