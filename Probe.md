@@ -67,7 +67,7 @@ The following table describes the parameters that can be specified to `New-PrtgC
 | `-Interactive`           | `False`     | Specifies that the container should be launched in interactive mode, allowing you to see the console     |
 | `-HyperV`                | `False`     | Specifies that the container should run using [Hyper-V isolation](Advanced#hyper-v-isolation)            |
 
-Unlike with `New-PrtgBuild`, *most* of the parameters to `New-PrtgContainer` are very important; I would strongly recommend using *all* of `-Probe`, `-Name`, `-ServerUrl`, `-Volume`, `-CustomSensorsPath`, `-CredentialSpec` and `-CredentialSpecAccount` whenever you create a probe.
+Unlike with `New-PrtgBuild`, *most* of the parameters that can be specified to `New-PrtgContainer` when creating a probe are very important; I would strongly recommend using *all* of `-Probe`, `-Name`, `-ServerUrl`, `-Volume`, `-CustomSensorsPath`, `-CredentialSpec` and `-CredentialSpecAccount` whenever you create a probe.
 
 * `-Probe` specifies that we're creating a probe`
 * `-Name` and `-ServerUrl` inform the PRTG Probe of both the name it should give itself, and the address of the PRTG Server it should connect to
