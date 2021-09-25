@@ -37,6 +37,7 @@ For most users, only the parameters `-Probe`, `-BaseImage` and `-AdditionalArgs`
 In theory, a new PRTG Probe container can be created as simply as follows
 
 ```powershell
+# Don't do this
 New-PrtgContainer -Probe
 ```
 
