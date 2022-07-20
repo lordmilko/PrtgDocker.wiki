@@ -14,6 +14,7 @@ Note: there are a number of important considerations to take into account when u
 PRTG Probe images can be created by specifying the `-Probe` parameter to `New-PrtgBuild`. When building PRTG Probes, simply place a *single* PRTG Probe installer in the *PrtgDocker* folder, then run
 
 ```powershell
+# Build a Server 2019 image
 New-PrtgBuild -Probe
 ```
 
