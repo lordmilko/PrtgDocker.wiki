@@ -105,4 +105,4 @@ To truly test that the gMSA is working, create a PRTG Probe container with a `-C
    klist get container_gmsa
    ```
 
-If you experience issues with WMI requests inside your docker container, you may be suffering from issues introduced in Windows Update KB5014702 which [hardens DCOM by default](https://support.microsoft.com/en-us/topic/kb5004442-manage-changes-for-windows-dcom-server-security-feature-bypass-cve-2021-26414-f1400b52-c141-43d2-941e-37ed901c769c). To resolve this issue, set `HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Ole\AppCompat` -> `RequireIntegrityActivationAuthenticationLevel` to `0` on each host you wish to monitor with WMI and then restart.
+If you experience issues with WMI requests inside your docker container, please see [[Image Compatibility]] for more info.
