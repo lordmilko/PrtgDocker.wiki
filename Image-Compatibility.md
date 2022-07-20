@@ -35,3 +35,5 @@ For more information please see the following articles
 
 * [Host and Container Version Compatibility](https://docs.microsoft.com/en-us/virtualization/windowscontainers/deploy-containers/update-containers#host-and-container-version-compatibility)
 * [You might encounter issues when using Windows Server containers with the February 11, 2020 security update release](https://support.microsoft.com/en-us/help/4542617/you-might-encounter-issues-when-using-windows-server-containers-with-t)
+
+If you experience issues with WMI requests inside your docker container, you may be suffering from issues introduced in Windows Update KB5014702 which [hardens DCOM by default](https://support.microsoft.com/en-us/topic/kb5004442-manage-changes-for-windows-dcom-server-security-feature-bypass-cve-2021-26414-f1400b52-c141-43d2-941e-37ed901c769c). To resolve this issue, set `HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Ole\AppCompat` -> `RequireIntegrityActivationAuthenticationLevel` to `0` on each host you wish to monitor with WMI and then restart.
