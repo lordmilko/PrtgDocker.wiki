@@ -1,9 +1,11 @@
-PRTG is compatible with both Windows Server 2016 and 2019 based images when utilizing (mainly) 64-bit executables. When installing in Server Core 2019 based images, PrtgDocker will
+PRTG is compatible with both Windows Server 2016, 2019 and 2022* based images. When installing in Server Core 2019 based images, PrtgDocker will
 automatically install the required fonts (Arial and Tahoma) required for PRTG's chart drawing library (Chart Director) that have been stripped from the base installation.
 
 Attempting to use the 32-bit version of `PRTG Server` will cause immediate crashes upon starting when utilizing any version of PRTG using Themida anti-cracking software (PRTG [16.4.28+](https://www.paessler.com/prtg/history/prtg-16#16.4.28)). The the 64-bit version of PRTG will always be automatically installed when the host server contains at least 6gb RAM.
 
 Due to the way that Docker for Windows works, the version of Windows running within a container must roughly match the version of Windows running outside of the container. This requirement can be circumvented however through the use of Hyper-V. For more information please see [Hyper-V Isolation](Advanced#hyper-v-isolation).
+
+* Server 2022 MUST be Windows Updated to run PRTG inside Docker. For more information, see below
 
 ### Windows Updates
 
@@ -37,3 +39,5 @@ For more information please see the following articles
 * [You might encounter issues when using Windows Server containers with the February 11, 2020 security update release](https://support.microsoft.com/en-us/help/4542617/you-might-encounter-issues-when-using-windows-server-containers-with-t)
 
 If you experience issues with WMI requests inside your docker container in Server 2016, you may be suffering from issues introduced in Windows Update KB5014702 which [hardens DCOM by default](https://support.microsoft.com/en-us/topic/kb5004442-manage-changes-for-windows-dcom-server-security-feature-bypass-cve-2021-26414-f1400b52-c141-43d2-941e-37ed901c769c). To resolve this issue, set `HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Ole\AppCompat` -> `RequireIntegrityActivationAuthenticationLevel` to `0` on each host you wish to monitor with WMI and then restart. This solution is merely a stop-gap however as from March 14, 2023 DCOM hardening will be force enabled with no way to disable it. While I don't know whether Server 2019 suffers from these issues, I can confirm that Server 2022 containers on Server 2022 hosts work without issue.
+
+On a fresh installation of Windows Server 2022, the whole server may blue screen when PRTG Probes are run inside docker. Specifically, various WMI sensors such as WMI Uptime may cause the system to blue screen. Microsoft suspected this was due to a bug in msquic.sys on the host server; installing the July 2022 CU resolved this issue. msquic.sys should be at least version 1.0.4.0
